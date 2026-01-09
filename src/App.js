@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { io } from "socket.io-client";
 import "./App.css";
+const socket = io("https://chatbackend-qkoe.onrender.com");
 
-const socket = io("http://localhost:5000");
 
 function App() {
   const [text, setText] = useState("");
